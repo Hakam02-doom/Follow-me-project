@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "gilroy-bold";
+    text-align: center;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: royalblue;
+}
+#card{
+    height: 600px;
+    width: 500px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    font-family: "gilroy-bold";
+    text-align: center;
+}
+img{
+    object-fit: cover;
+    object-position: center;
+    height: 300px;
+    width: 450px;
+    margin: 25px;
+    border-radius: 20px;
+}
+h1{
+    font-size: 40px;
+}
+h2{
+    margin-top: 10px;
+    color: red;
+}
+button{
+    margin-top: 60px;
+    padding: 10px 30px;
+    border-radius: 50px;
+    border: none;
+    background-color: royalblue;
+    color: aliceblue;
+    font-size: 30px;
+    font-weight: 600;
+}
